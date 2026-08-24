@@ -1,0 +1,5 @@
+# Contexto de trabalho local (planos, resumos de TCC, anotações) — nunca publicar
+.context/
+
+# macOS
+.DS_Store
